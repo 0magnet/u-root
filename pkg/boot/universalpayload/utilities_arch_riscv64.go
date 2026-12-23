@@ -14,7 +14,7 @@ import (
 	"strconv"
 	"unsafe"
 
-	"github.com/u-root/u-root/pkg/dt"
+	"github.com/0magnet/u-root/pkg/dt"
 )
 
 // QEMU's virt machine places a 16550 at this MMIO address. Used when the

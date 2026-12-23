@@ -15,7 +15,7 @@ import (
 	"syscall"
 	"testing"
 
-	"github.com/u-root/u-root/pkg/boot"
+	"github.com/0magnet/u-root/pkg/boot"
 )
 
 func TestParseCmdline(t *testing.T) {

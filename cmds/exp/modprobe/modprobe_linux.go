@@ -25,8 +25,8 @@ import (
 	"strings"
 	"sync"
 
-	"github.com/u-root/u-root/pkg/kmodule"
-	"github.com/u-root/u-root/pkg/uroot/unixflag"
+	"github.com/0magnet/u-root/pkg/kmodule"
+	"github.com/0magnet/u-root/pkg/uroot/unixflag"
 )
 
 var errUsage = errors.New("one module and optional module options required")

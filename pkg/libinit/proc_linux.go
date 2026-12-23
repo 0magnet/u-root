@@ -12,8 +12,8 @@ import (
 	"os/exec"
 	"strings"
 
-	"github.com/u-root/u-root/pkg/pty"
-	"github.com/u-root/u-root/pkg/termios"
+	"github.com/0magnet/u-root/pkg/pty"
+	"github.com/0magnet/u-root/pkg/termios"
 	"golang.org/x/sys/unix"
 )
 

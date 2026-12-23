@@ -1,4 +1,4 @@
-module github.com/u-root/u-root
+module github.com/0magnet/u-root
 
 go 1.27.0
 

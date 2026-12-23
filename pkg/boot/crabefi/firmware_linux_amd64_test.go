@@ -18,7 +18,7 @@ import (
 	"testing"
 
 	"github.com/orangecms/go-framebuffer/framebuffer"
-	"github.com/u-root/u-root/pkg/boot/kexec"
+	"github.com/0magnet/u-root/pkg/boot/kexec"
 )
 
 func TestReadRSDPAt(t *testing.T) {

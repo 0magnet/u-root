@@ -13,7 +13,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/u-root/u-root/pkg/boot/kexec"
+	"github.com/0magnet/u-root/pkg/boot/kexec"
 )
 
 // Same wire format as CrabEFI's .note.crabefi, independent of section headers.

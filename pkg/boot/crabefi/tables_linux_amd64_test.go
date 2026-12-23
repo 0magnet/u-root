@@ -14,8 +14,8 @@ import (
 	"slices"
 	"testing"
 
-	"github.com/u-root/u-root/pkg/boot/kexec"
-	"github.com/u-root/u-root/pkg/smbios"
+	"github.com/0magnet/u-root/pkg/boot/kexec"
+	"github.com/0magnet/u-root/pkg/smbios"
 )
 
 func TestCorebootChecksum(t *testing.T) {

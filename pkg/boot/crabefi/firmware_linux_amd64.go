@@ -20,8 +20,8 @@ import (
 	"unsafe"
 
 	"github.com/orangecms/go-framebuffer/framebuffer"
-	"github.com/u-root/u-root/pkg/acpi"
-	"github.com/u-root/u-root/pkg/boot/kexec"
+	"github.com/0magnet/u-root/pkg/acpi"
+	"github.com/0magnet/u-root/pkg/boot/kexec"
 	"golang.org/x/sys/unix"
 )
 

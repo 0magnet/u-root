@@ -17,7 +17,7 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/u-root/u-root/pkg/termios"
+	"github.com/0magnet/u-root/pkg/termios"
 	"golang.org/x/sys/unix"
 )
 

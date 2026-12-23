@@ -15,9 +15,9 @@ import (
 	"slices"
 	"sort"
 
-	"github.com/u-root/u-root/pkg/align"
-	"github.com/u-root/u-root/pkg/boot/kexec"
-	"github.com/u-root/u-root/pkg/smbios"
+	"github.com/0magnet/u-root/pkg/align"
+	"github.com/0magnet/u-root/pkg/boot/kexec"
+	"github.com/0magnet/u-root/pkg/smbios"
 	"golang.org/x/sys/unix"
 )
 

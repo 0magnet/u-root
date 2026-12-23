@@ -12,7 +12,7 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/u-root/u-root/pkg/upath"
+	"github.com/0magnet/u-root/pkg/upath"
 )
 
 // linkInRoot creates newname as a hard link to oldname, with both names

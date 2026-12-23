@@ -12,9 +12,9 @@ import (
 	"math"
 	"os"
 
-	"github.com/u-root/u-root/pkg/boot/image"
-	"github.com/u-root/u-root/pkg/boot/kexec"
-	"github.com/u-root/u-root/pkg/dt"
+	"github.com/0magnet/u-root/pkg/boot/image"
+	"github.com/0magnet/u-root/pkg/boot/kexec"
+	"github.com/0magnet/u-root/pkg/dt"
 )
 
 func kexecLoadRISCVImage(kernel, ramfs *os.File, cmdline string, dtb io.ReaderAt, reservedRanges kexec.Ranges) (*kimage, error) {

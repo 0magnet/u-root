@@ -12,9 +12,9 @@ import (
 	"math"
 	"os"
 
-	"github.com/u-root/u-root/pkg/boot/kexec"
-	"github.com/u-root/u-root/pkg/boot/zimage"
-	"github.com/u-root/u-root/pkg/dt"
+	"github.com/0magnet/u-root/pkg/boot/kexec"
+	"github.com/0magnet/u-root/pkg/boot/zimage"
+	"github.com/0magnet/u-root/pkg/dt"
 )
 
 const (

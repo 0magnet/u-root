@@ -19,7 +19,7 @@ import (
 	"time"
 
 	"github.com/u-root/gobusybox/src/pkg/bb/findpkg"
-	"github.com/u-root/u-root/pkg/cpio"
+	"github.com/0magnet/u-root/pkg/cpio"
 )
 
 // A version query is whatever follows the last "@", because a Go package path
@@ -30,8 +30,8 @@ func TestParsePatternSplitsOnTheLastAt(t *testing.T) {
 		path  string
 		query string
 	}{
-		{"github.com/u-root/u-root/cmds/core/...", "github.com/u-root/u-root/cmds/core/...", ""},
-		{"github.com/u-root/u-root/cmds/core/ls@v0.16.0", "github.com/u-root/u-root/cmds/core/ls", "v0.16.0"},
+		{"github.com/0magnet/u-root/cmds/core/...", "github.com/0magnet/u-root/cmds/core/...", ""},
+		{"github.com/0magnet/u-root/cmds/core/ls@v0.16.0", "github.com/0magnet/u-root/cmds/core/ls", "v0.16.0"},
 		{"example.com/m@main", "example.com/m", "main"},
 		// The major version suffix is part of the path, not a query, so
 		// splitting on the first "@" would take the wrong half.
@@ -127,9 +127,9 @@ func TestArchiveLinksEveryCommandAtTheBusybox(t *testing.T) {
 	}
 
 	recs, err := testOpts().archive(bbPath, []string{
-		"github.com/u-root/u-root/cmds/core/init",
-		"github.com/u-root/u-root/cmds/core/gosh",
-		"github.com/u-root/u-root/cmds/core/ls",
+		"github.com/0magnet/u-root/cmds/core/init",
+		"github.com/0magnet/u-root/cmds/core/gosh",
+		"github.com/0magnet/u-root/cmds/core/ls",
 	})
 	if err != nil {
 		t.Fatalf("archive: %v", err)
@@ -169,7 +169,7 @@ func TestArchiveRefusesASymlinkToAMissingCommand(t *testing.T) {
 	}
 
 	// gosh is present, so only the init symlink can fail here.
-	_, err := testOpts().archive(bbPath, []string{"github.com/u-root/u-root/cmds/core/gosh"})
+	_, err := testOpts().archive(bbPath, []string{"github.com/0magnet/u-root/cmds/core/gosh"})
 	if err == nil {
 		t.Fatal("archive with no init command succeeded, want an error")
 	}

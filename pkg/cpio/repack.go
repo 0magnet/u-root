@@ -15,7 +15,7 @@ import (
 	"runtime"
 	"strings"
 
-	"github.com/u-root/u-root/pkg/gzip"
+	"github.com/0magnet/u-root/pkg/gzip"
 	"github.com/ulikunitz/xz"
 )
 

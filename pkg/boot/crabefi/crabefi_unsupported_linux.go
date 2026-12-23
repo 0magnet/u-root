@@ -10,7 +10,7 @@ import (
 	"fmt"
 	"io"
 
-	"github.com/u-root/u-root/pkg/boot/kexec"
+	"github.com/0magnet/u-root/pkg/boot/kexec"
 )
 
 // Supported reports whether PrepareLoad works on this platform.

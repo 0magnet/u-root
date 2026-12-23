@@ -18,8 +18,8 @@ import (
 
 	"github.com/google/go-cmp/cmp"
 	"github.com/orangecms/go-framebuffer/framebuffer"
-	"github.com/u-root/u-root/pkg/boot/kexec"
-	"github.com/u-root/u-root/pkg/smbios"
+	"github.com/0magnet/u-root/pkg/boot/kexec"
+	"github.com/0magnet/u-root/pkg/smbios"
 )
 
 func testPayload(t *testing.T, change func(*elf.Header64, *elf.Prog64)) []byte {

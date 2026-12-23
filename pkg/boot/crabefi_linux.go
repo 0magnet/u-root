@@ -8,8 +8,8 @@ import (
 	"fmt"
 	"io"
 
-	"github.com/u-root/u-root/pkg/boot/crabefi"
-	"github.com/u-root/u-root/pkg/boot/kexec"
+	"github.com/0magnet/u-root/pkg/boot/crabefi"
+	"github.com/0magnet/u-root/pkg/boot/kexec"
 )
 
 // CrabEFIImage boots a fresh UEFI environment using a CrabEFI coreboot payload.

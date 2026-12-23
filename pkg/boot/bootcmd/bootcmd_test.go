@@ -9,7 +9,7 @@ import (
 	"slices"
 	"testing"
 
-	"github.com/u-root/u-root/pkg/boot/menu"
+	"github.com/0magnet/u-root/pkg/boot/menu"
 )
 
 type entry struct {

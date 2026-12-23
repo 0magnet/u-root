@@ -10,8 +10,8 @@ import (
 
 	"testing"
 
-	"github.com/u-root/u-root/pkg/boot/kexec"
-	"github.com/u-root/u-root/pkg/dt"
+	"github.com/0magnet/u-root/pkg/boot/kexec"
+	"github.com/0magnet/u-root/pkg/dt"
 )
 
 func riscvMemFDT() *dt.FDT {

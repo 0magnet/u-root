@@ -18,11 +18,11 @@ import (
 	"strings"
 	"syscall"
 
-	"github.com/u-root/u-root/pkg/cmdline"
-	"github.com/u-root/u-root/pkg/cp"
-	"github.com/u-root/u-root/pkg/kmodule"
-	"github.com/u-root/u-root/pkg/mount"
-	"github.com/u-root/u-root/pkg/ulog"
+	"github.com/0magnet/u-root/pkg/cmdline"
+	"github.com/0magnet/u-root/pkg/cp"
+	"github.com/0magnet/u-root/pkg/kmodule"
+	"github.com/0magnet/u-root/pkg/mount"
+	"github.com/0magnet/u-root/pkg/ulog"
 	"golang.org/x/sys/unix"
 )
 

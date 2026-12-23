@@ -13,7 +13,7 @@ import (
 	"io"
 	"math"
 
-	"github.com/u-root/u-root/pkg/align"
+	"github.com/0magnet/u-root/pkg/align"
 )
 
 // validateEntryABI requires CrabEFI's version-1 64-bit entry contract. The

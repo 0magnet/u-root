@@ -15,7 +15,7 @@ import (
 	"syscall"
 	"testing"
 
-	"github.com/u-root/u-root/pkg/cpio"
+	"github.com/0magnet/u-root/pkg/cpio"
 )
 
 func checkFileInfo(t *testing.T, ent *dirEnt, newFileInfo os.FileInfo) {

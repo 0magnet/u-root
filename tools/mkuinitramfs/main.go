@@ -19,7 +19,7 @@ import (
 	"github.com/u-root/gobusybox/src/pkg/bb"
 	"github.com/u-root/gobusybox/src/pkg/bb/findpkg"
 	"github.com/u-root/gobusybox/src/pkg/golang"
-	"github.com/u-root/u-root/pkg/cpio"
+	"github.com/0magnet/u-root/pkg/cpio"
 )
 
 // opts is what the command line asks for.
@@ -50,7 +50,7 @@ func parseArgs(args []string) (*opts, error) {
 		return nil, err
 	}
 	if fs.NArg() == 0 {
-		return nil, fmt.Errorf("usage: %s [flags] <pattern>[@version]...\n\ne.g. %s github.com/u-root/u-root/cmds/core/...@latest", name, name)
+		return nil, fmt.Errorf("usage: %s [flags] <pattern>[@version]...\n\ne.g. %s github.com/0magnet/u-root/cmds/core/...@latest", name, name)
 	}
 	for _, arg := range fs.Args() {
 		p, err := parsePattern(arg)

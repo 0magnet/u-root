@@ -5,7 +5,7 @@
 // Command mkuinitramfs builds a u-root initramfs from the Go module cache,
 // without a source checkout.
 //
-//	mkuinitramfs -o initramfs.cpio github.com/u-root/u-root/cmds/core/...@v0.16.0
+//	mkuinitramfs -o initramfs.cpio github.com/0magnet/u-root/cmds/core/...@v0.16.0
 //
 // It writes a module requiring what you named. That module stands in for the
 // checkout. It holds no source, only the go.mod and go.sum saying what your
@@ -21,7 +21,7 @@
 // with has to be at least as new as the Go your modules declare. Build it
 // with a current toolchain:
 //
-//	GOTOOLCHAIN=go1.27.2 go install github.com/u-root/u-root/tools/mkuinitramfs@latest
+//	GOTOOLCHAIN=go1.27.2 go install github.com/0magnet/u-root/tools/mkuinitramfs@latest
 //
 // GOTOOLCHAIN matters here and nowhere else. It picks the Go that compiles
 // the command. Setting it when you run the command does nothing, since by
@@ -38,17 +38,17 @@
 // commit, or latest.
 //
 //	mkuinitramfs -o initramfs.cpio \
-//		github.com/u-root/u-root/cmds/core/...@v0.16.0
+//		github.com/0magnet/u-root/cmds/core/...@v0.16.0
 //
 // Name commands from other modules and they are built into the same binary
 // and linked into /bbin like any other:
 //
 //	mkuinitramfs -o initramfs.cpio \
-//		github.com/u-root/u-root/cmds/core/...@main \
+//		github.com/0magnet/u-root/cmds/core/...@main \
 //		golang.org/x/tools/gopls@latest
 //
 //	mkuinitramfs -o initramfs.cpio \
-//		github.com/u-root/u-root/cmds/core/...@main \
+//		github.com/0magnet/u-root/cmds/core/...@main \
 //		github.com/microsoft/typescript-go/cmd/tsgo@latest
 //
 // A trailing /... takes a whole subtree, and that costs more than it looks.
@@ -56,7 +56,7 @@
 // cmd/... gives 64 MB, since five more commands come with it:
 //
 //	mkuinitramfs -o initramfs.cpio \
-//		github.com/u-root/u-root/cmds/core/...@main \
+//		github.com/0magnet/u-root/cmds/core/...@main \
 //		perkeep.org/cmd/pk@latest
 //
 // # When it goes wrong
@@ -102,8 +102,8 @@
 // a repository's newest tag is months behind main, you get the tag, with
 // whatever dependencies it had then. Use @main if you want the branch.
 //
-//	go list -m github.com/u-root/u-root@latest
-//	go list -m github.com/u-root/u-root@main
+//	go list -m github.com/0magnet/u-root@latest
+//	go list -m github.com/0magnet/u-root@main
 //
 // These print different versions whenever the tag is not the tip. Only when a
 // module has no tags at all does @latest mean the tip.
